@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/ExamSession.App/ExamSession.App.csproj" />
+  <Project Path="src/ExamSession.Domain/ExamSession.Domain.csproj" />
+</Solution>
